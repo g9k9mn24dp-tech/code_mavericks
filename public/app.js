@@ -26,6 +26,7 @@ const allProducts = () => {
   ];
 
   const order = [
+    "brain-ruckus",
     "literally-illiterate",
     "dont-do-that",
     "stillspace",
@@ -185,7 +186,7 @@ function productCard(p) {
     : "";
 
   const actionText = p.url
-    ? "Open App"
+    ? (p.id === "brain-ruckus" ? "App Store" : "Open App")
     : "View details";
 
   return `

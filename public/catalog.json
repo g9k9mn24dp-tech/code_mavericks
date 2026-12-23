@@ -7,12 +7,12 @@
       "tagline": "Word puzzles, spelling, stories and daily challenges.",
       "description": "A colourful word game packed with Word Circle puzzles, quizzes, spelling challenges, interactive stories and daily play. Build streaks, sharpen your skills and keep levelling up.",
       "price": "Free",
-"status": "Available",
-"url": "https://apps.apple.com/gb/app/literally-illiterate-game/id6808988230",
+      "status": "Available",
+      "url": "https://apps.apple.com/gb/app/literally-illiterate-game/id6808988230",
       "page": "/literally-illiterate.html",
       "image": "/Literally-illiterate.PNG",
-"accent1": "#18d9ff",
-"accent2": "#7a49ff",
+      "accent1": "#18d9ff",
+      "accent2": "#7a49ff",
       "features": [
         "Vocabulary challenges",
         "Comprehension rounds",
@@ -21,69 +21,90 @@
       ]
     },
     {
-  "id": "stillspace",
-  "name": "StillSpace",
-  "category": "Mental Wellness",
-  "tagline": "Find your calm. Anytime, anywhere.",
-  "description": "Your personal sanctuary for mental wellness, offering guided practices for focus, sleep, stress relief and anxiety management to help you find balance every day.",
-  "price": "Free",
-  "status": "coming soon",
+      "id": "stillspace",
+      "name": "StillSpace",
+      "category": "Mental Wellness",
+      "tagline": "Find your calm. Anytime, anywhere.",
+      "description": "Your personal sanctuary for mental wellness, offering guided practices for focus, sleep, stress relief and anxiety management to help you find balance every day.",
+      "price": "Free",
+      "status": "coming soon",
       "page": "/stillspace.html",
-  "image": "/Stillspace.PNG",
-  "accent1": "#45e6dc",
-  "accent2": "#8d63ff",
-  "features": [
-    "Guided relaxation",
-    "Sleep support",
-    "Stress relief",
-    "Focus and mindfulness"
-        ]
-  }
-],
-"games": [
-  {
-    "id": "dont-do-that",
-    "name": "Dont Do That",
-    "category": "Game",
-    "tagline": "Do the opposite. Pick the wrong answer. Break every rule.",
-    "description": "A chaotic rule-breaking game where doing the wrong thing is exactly the right thing.",
-    "price": "Free",
-    "status": "Available",
-    "url": "https://apps.apple.com/gb/app/dont-do-that/id6809044643",
-    "page": "/dont-do-that.html",
-    "image": "/Dont-do-that.PNG",
-    "accent1": "#ff3b30",
-    "accent2": "#ff9500",
-    "features": [
-      "Daily challenges",
-      "Head-to-head battles",
-      "Global leaderboards",
-      "Player progression",
-      "Coin shop",
-      "Premium themes and effects"
-        ]
-  },
-  {
-    "id": "dungeon-realm-online",
-    "name": "Dungeon Realm Online",
-    "category": "Tabletop RPG",
-    "tagline": "Explore. Fight. Solve. Survive.",
-    "description": "A D&D-inspired online tabletop adventure where you gather your party, explore fantasy realms, battle monsters, solve puzzles and experience rich story-driven campaigns.",
-    "price": "£4.99",
-    "status": "coming soon",
-    "page": "/dungeon-realm-online.html",
-    "image": "/Dungeon-Realm-Online.PNG",
-    "accent1": "#c9984a",
-    "accent2": "#1b2735",
-    "features": [
-      "Story-driven campaigns",
-      "Online co-op",
-      "Dice-based combat",
-      "Character progression",
-      "Tactical battles",
-      "Puzzles and exploration"
-    ]
-  }
-]
+      "image": "/Stillspace.PNG",
+      "accent1": "#45e6dc",
+      "accent2": "#8d63ff",
+      "features": [
+        "Guided relaxation",
+        "Sleep support",
+        "Stress relief",
+        "Focus and mindfulness"
+      ]
+    }
+  ],
+  "games": [
+    {
+      "id": "brain-ruckus",
+      "name": "Brain Ruckus",
+      "category": "Puzzle Game",
+      "tagline": "42 games. One purchase. No subscription.",
+      "description": "Explore memory challenges, logic puzzles, word and number games, and daily activities on iPhone and iPad.",
+      "price": "£2.99",
+      "status": "Available",
+      "url": "https://apps.apple.com/gb/app/brain-ruckus-brain-training/id6825954757",
+      "page": "/brain-ruckus.html",
+      "image": "/Brain-Ruckus.png",
+      "accent1": "#18d9ff",
+      "accent2": "#7a49ff",
+      "features": [
+        "Connect the Colours",
+        "Fit the Blocks",
+        "Memory challenges",
+        "Colour Clash",
+        "Word and number games",
+        "Daily challenges"
+      ]
+    },
+    {
+      "id": "dont-do-that",
+      "name": "Dont Do That",
+      "category": "Game",
+      "tagline": "Do the opposite. Pick the wrong answer. Break every rule.",
+      "description": "A chaotic rule-breaking game where doing the wrong thing is exactly the right thing.",
+      "price": "Free",
+      "status": "Available",
+      "url": "https://apps.apple.com/gb/app/dont-do-that/id6809044643",
+      "page": "/dont-do-that.html",
+      "image": "/Dont-do-that.PNG",
+      "accent1": "#ff3b30",
+      "accent2": "#ff9500",
+      "features": [
+        "Daily challenges",
+        "Head-to-head battles",
+        "Global leaderboards",
+        "Player progression",
+        "Coin shop",
+        "Premium themes and effects"
+      ]
+    },
+    {
+      "id": "dungeon-realm-online",
+      "name": "Dungeon Realm Online",
+      "category": "Tabletop RPG",
+      "tagline": "Explore. Fight. Solve. Survive.",
+      "description": "A D&D-inspired online tabletop adventure where you gather your party, explore fantasy realms, battle monsters, solve puzzles and experience rich story-driven campaigns.",
+      "price": "£4.99",
+      "status": "coming soon",
+      "page": "/dungeon-realm-online.html",
+      "image": "/Dungeon-Realm-Online.PNG",
+      "accent1": "#c9984a",
+      "accent2": "#1b2735",
+      "features": [
+        "Story-driven campaigns",
+        "Online co-op",
+        "Dice-based combat",
+        "Character progression",
+        "Tactical battles",
+        "Puzzles and exploration"
+      ]
+    }
+  ]
 }
-
