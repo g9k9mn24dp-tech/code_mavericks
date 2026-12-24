@@ -193,6 +193,7 @@
       }
     }
   </style>
+<style>.cm-adverts{width: min(100%,1120px);margin:48px auto 32px;padding:0 0 12px}.dungeon-page .cm-adverts{width:90%}.cm-adverts h2{margin:0 0 20px;font-size:clamp(1.5rem,3vw,2rem)}.cm-ad-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}.cm-ad-card{margin:0;min-width:0;border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:16px;background:rgba(255,255,255,.035)}.cm-ad-card video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#08090f;border-radius:10px}.cm-ad-card h3{font-size:1.05rem;margin:12px 0 6px}.cm-ad-card p{font-size:.8rem;line-height:1.5;margin:8px 0;color:#b7bfce}.cm-ad-card a,.cm-ad-card button{font-size:.85rem;margin:8px 12px 0 0;color:inherit}.cm-ad-card button{cursor:pointer;background:transparent;border:1px solid #8992a3;border-radius:8px;padding:6px 10px}.cm-ad-card [hidden]{display:none!important}.cm-ad-card a{text-decoration:underline}</style>
 </head>
 
 <body>
@@ -275,7 +276,10 @@
 
     </section>
 
-    <footer class="studio-footer">
+    
+<section class="cm-adverts" aria-label="Promotional videos"><h2>Watch the adverts</h2><div class="cm-ad-grid"><article class="cm-ad-card"><video controls playsinline preload="none" src="/dont-do-that-ad.mp4" aria-label="Don't Do That — promotional advert"></video><h3>Don't Do That — promotional advert</h3><p>AD | AI-generated promotional content</p><p role="status" hidden></p><button type="button" hidden>Retry video</button><a href="/dont-do-that-ad.mp4" target="_blank" rel="noopener">Open video</a></article></div></section>
+<script>(function(){document.querySelectorAll('.cm-ad-card').forEach(function(card){const v=card.querySelector('video'),s=card.querySelector('[role=status]'),b=card.querySelector('button');function fail(){s.textContent='Video could not load. Retry or open the video directly.';s.hidden=false;b.hidden=false}v.addEventListener('error',fail);v.addEventListener('canplay',()=>{s.hidden=true;b.hidden=true});b.addEventListener('click',()=>{s.hidden=true;b.hidden=true;v.load();v.play().catch(fail)});if(v.error)fail()})})();</script>
+<footer class="studio-footer">
       © Code Mavericks · Build different. Play different.
     </footer>
 
