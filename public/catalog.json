@@ -38,6 +38,26 @@
         "Stress relief",
         "Focus and mindfulness"
       ]
+    },
+    {
+      "id": "book-mavericks",
+      "name": "Book Mavericks",
+      "category": "Digital Bookstore",
+      "tagline": "Read different. Think different.",
+      "description": "Discover a new world of original fiction, practical guides, puzzle books and interactive adventures.",
+      "price": "Digital books",
+      "status": "Coming Soon",
+      "url": "https://book-mavericks.singlecoral15.chatgpt.site/",
+      "page": "/book-mavericks.html",
+      "image": "/book-mavericks-logo.webp",
+      "accent1": "#c9984a",
+      "accent2": "#7a49ff",
+      "features": [
+        "Original fiction",
+        "Practical guides",
+        "Puzzle books",
+        "Interactive adventures"
+      ]
     }
   ],
   "games": [

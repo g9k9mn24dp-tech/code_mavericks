@@ -33,7 +33,8 @@ const allProducts = () => {
     "dungeon-realm-online",
     "steampunk-chronicles",
     "number-outlaw",
-    "utility-lab"
+    "utility-lab",
+    "book-mavericks"
   ];
 
   return products.sort((a, b) => {
@@ -185,12 +186,14 @@ function productCard(p) {
     `
     : "";
 
-  const actionText = p.url
-    ? (p.id === "brain-ruckus" ? "App Store" : "Open App")
-    : "View details";
+  const actionText = p.id === "book-mavericks"
+    ? "Bookstore"
+    : p.url
+      ? (p.id === "brain-ruckus" ? "App Store" : "Open App")
+      : "View details";
 
   return `
-    <article class="release-card">
+    <article class="release-card" id="${escapeHtml(p.id)}">
 
       <div
         class="release-art"
